@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🛰️ ERC Rover Görev Kontrol Merkezi (GCS) — Omega Edition
 
 ![Hero Banner](assets/hero_banner.png)
